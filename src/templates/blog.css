@@ -1,0 +1,47 @@
+.blog {
+  max-width: 44rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.blog :is(h1, h2, h3) {
+  line-height: 1.2;
+}
+
+.blog .byline {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.blog figure {
+  margin: 1em 0;
+}
+
+.blog img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.blog figcaption {
+  font-style: italic;
+}
+
+.blog pre,
+.blog table {
+  display: block;
+  overflow-x: auto;
+}
+
+.blog table {
+  border-collapse: collapse;
+  overflow-wrap: normal;
+}
+
+.blog th,
+.blog td {
+  padding: 0.25em 0.5em;
+  border: 1px solid #aaa;
+  text-align: left;
+}
